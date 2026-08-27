@@ -11,19 +11,22 @@
   <main class="page document">
     <p><a href="index.html">Back to support</a></p>
     <h1>Privacy Policy</h1>
-    <p class="muted">Last updated: July 20, 2026</p>
+    <p class="muted">Last updated: August 26, 2026</p>
 
     <h2>Overview</h2>
-    <p>Liar's Deck is a local multiplayer game. It does not require an account, does not collect analytics, does not track users, and does not sell personal information.</p>
+    <p>Liar's Deck is a private multiplayer game. It does not require an account, use analytics or advertising, track users across apps or websites, or sell personal information.</p>
 
     <h2>Information You Provide</h2>
-    <p>You may enter a display name so nearby friends can recognize you in a local game. That name is used for gameplay and may be visible to nearby players while hosting or joining a table.</p>
+    <p>You may enter a display name so friends can recognize you in a table. Your display name is visible to the other players in that private table.</p>
 
-    <h2>Local Network Play</h2>
-    <p>The app uses local networking so nearby devices can discover, host, and join a game. Gameplay messages are exchanged between participating devices during a local session. These messages are not sent to a developer-operated server.</p>
+    <h2>Online Relay Play</h2>
+    <p>The app sends the table code, player display names, random in-app identifiers, resume credentials, and gameplay messages through a Cloudflare relay to connect the host and joining players. The relay forwards these messages only to operate the live private match. The application does not write table or gameplay messages to a database or other durable storage.</p>
+
+    <h2>Service Metadata</h2>
+    <p>Cloudflare processes network information such as IP addresses and request metadata to deliver, secure, and operate the relay service. Cloudflare's handling of this technical information is governed by its own privacy policy.</p>
 
     <h2>Data Stored on Your Device</h2>
-    <p>The app may remember your display name on your device for convenience. You can change it in the app or remove it by deleting the app.</p>
+    <p>The app may store your display name, random device-session identifiers, and temporary table-resume credentials on your device so you can play and reconnect after a brief interruption. You can remove this information by deleting the app.</p>
 
     <h2>Data We Do Not Collect</h2>
     <ul>
@@ -36,7 +39,7 @@
     </ul>
 
     <h2>Third-Party Services</h2>
-    <p>The app is distributed through Apple's App Store and may be tested through TestFlight. Apple's own privacy practices apply to those services.</p>
+    <p>The multiplayer relay runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. The app is distributed through Apple's App Store and may be tested through TestFlight. Apple and Cloudflare's privacy practices apply to their respective services.</p>
 
     <h2>Children</h2>
     <p>Liar's Deck is not directed to children under 13. If you believe a child has provided personal information through support email, contact us and we will delete it.</p>
